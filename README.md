@@ -1,258 +1,150 @@
 # ALIP — AI Lab & Infrastructure Program
 
-> A staged program for building a privately controlled, scalable, reproducible, and governed AI research environment.
-
-> **Repository availability (2026-12-08):** The canonical GitHub repository currently contains documentation only; no deployed infrastructure or validation records are tracked here yet.
-
-## Overview
-
-ALIP is the program responsible for designing, building, operating, and evolving the physical and computational foundation required for serious AI research under direct human control.
-
-It is not a single application, AI model, workstation, or server. ALIP encompasses the complete laboratory environment in which AI systems and research projects can be developed, tested, validated, and operated. That environment includes compute, storage, networking, power, cooling, facilities, software runtimes, operating procedures, governance controls, validation practices, financial planning, and phased expansion.
-
-In practical terms, ALIP is the plan for growing from modest local infrastructure into a dedicated AI laboratory without losing control, reproducibility, or architectural coherence along the way.
-
-## Purpose
-
-Many AI projects begin with software and rely on whatever infrastructure happens to be available. That approach may be adequate for short experiments, but it becomes limiting when the work depends on:
-
-- Local control of models and data
-- Long-running or resource-intensive workloads
-- Multiple models and specialized AI services
-- Retrieval-augmented generation and shared knowledge systems
-- Embedding, evaluation, and fine-tuning pipelines
-- Repeatable experiments and comparable results
-- Known hardware, software, storage, and network conditions
-- Explicit human authorization and controlled change
-- Auditable operations and preserved evidence
-- Reliable power, cooling, monitoring, and recovery
-
-ALIP exists because these requirements cannot be solved by another application alone. They require a deliberately designed environment beneath the applications.
-
-## Mission
-
-ALIP's mission is to establish and continually improve a controlled AI laboratory that supports deterministic, reproducible, evidence-driven, and governance-aware research.
-
-The program is intended to:
-
-1. Provide shared infrastructure for multiple independent AI projects.
-2. Keep important models, data, services, and research artifacts under local control.
-3. Make experiments repeatable, measurable, and defensible.
-4. Integrate authorization, logging, validation, and change control into laboratory operations.
-5. Grow through deliberate phases in which each investment contributes to the eventual laboratory architecture.
-6. Create a credible foundation for collaboration, funding, and long-term research.
-
-## Program Scope
-
-ALIP joins several closely related responsibilities into one coordinated program.
-
-### Physical Laboratory
-
-ALIP defines the environment in which the infrastructure operates, including:
-
-- Facility and workspace requirements
-- Electrical capacity and distribution
-- Cooling, ventilation, and environmental monitoring
-- Equipment placement and compute density
-- Physical access and equipment protection
-- Maintenance access and operational safety
-- Expansion capacity
-
-The long-term laboratory is designed conceptually before its first phase is purchased. Early equipment does not need to reproduce the final facility, but it should fit into a larger architecture instead of becoming an isolated collection of systems.
-
-### Compute and Data Infrastructure
-
-ALIP plans and provisions infrastructure for workloads such as:
-
-- Local model inference
-- Concurrent and multi-model operation
-- Retrieval-augmented generation
-- Embedding generation and vector search
-- Data normalization and preprocessing
-- Model evaluation and benchmarking
-- LoRA and other practical fine-tuning methods
-- Artifact analysis
-- Development and test environments
-- Long-running agents, jobs, and services
-- Shared storage and model registries
-- Workload distribution across multiple systems
-
-### Reproducible Research
-
-ALIP is intended to preserve enough context to explain and reproduce an execution. Depending on the workload, that record may include:
-
-- Hardware configuration
-- Operating system, driver, and runtime versions
-- Model identity and version
-- Dataset or corpus identity
-- Input parameters and execution settings
-- Environment state
-- Performance measurements
-- Results and generated artifacts
-- Failures, anomalies, and recovery actions
-- Changes made between experiments
-
-The objective is to answer a basic but demanding question:
-
-> What ran, where did it run, under which configuration, using what evidence, and can the result be reproduced?
-
-### Infrastructure Validation
-
-The laboratory provides a controlled place to test new combinations of hardware, software, models, storage, networking, and governance controls before they become trusted infrastructure.
-
-Validation may include determining whether:
-
-- A model behaves consistently across runtimes or machines
-- A workload can move between systems without changing its results
-- Storage and networking satisfy the requirements of a pipeline
-- A hardware upgrade produces a meaningful workload improvement
-- Authorization policies prevent unapproved actions
-- Logs contain enough evidence to reconstruct an execution
-- Services recover predictably after interruption or failure
-
-### Laboratory Governance
-
-Governance is part of the laboratory architecture rather than documentation added after deployment.
-
-ALIP is guided by the following principles:
-
-- **Human authority:** Consequential actions remain subject to human direction and authorization.
-- **Explicit change:** Material changes are visible, intentional, and documented.
-- **Auditability:** Important operations produce records that can be reviewed later.
-- **Reproducibility:** Results should be repeatable under preserved conditions whenever practicable.
-- **Evidence-bound claims:** Conclusions are limited to what the available evidence supports.
-- **Controlled evolution:** Infrastructure and policies change through deliberate, reviewable decisions.
-- **Modularity:** Components can be inspected, tested, upgraded, or replaced without obscuring the system as a whole.
-
-## Architectural Role
-
-ALIP occupies the laboratory and infrastructure layer beneath applied AI systems.
-
-```mermaid
-flowchart TB
-    A["Applied projects and research"]
-    B["Shared AI services and governance"]
-    C["ALIP laboratory operations"]
-    D["Compute, storage, network, power, and facility"]
-
-    A --> B
-    B --> C
-    C --> D
-```
-
-Applied projects are responsible for their own domain behavior: analyzing artifacts, assisting engineering work, performing diagnostics, managing knowledge, or supporting another defined purpose. ALIP provides the controlled environment those projects use.
-
-This separation prevents every project from having to become its own hardware lab, infrastructure manager, validation program, and operating framework.
-
-ALIP may support other platforms in the broader blAIne ecosystem, but it is not owned by or limited to any single application. Its infrastructure should remain useful to independent projects with different models, data, tools, and governance needs.
-
-## Phased Development
-
-ALIP is designed to grow in deliberate stages rather than through an arbitrary sequence of hardware purchases.
-
-### Phase 1 — Viable Laboratory Foundation
-
-Establish the smallest serious implementation capable of useful controlled work. This phase is expected to validate:
-
-- Local AI operation
-- Initial compute, storage, and networking
-- Repeatable model execution
-- Basic monitoring and governance controls
-- Support for the first active research workloads
-- Practical understanding of power, cooling, and operating constraints
-
-### Phase 2 — Capacity and Integration
-
-Expand the foundation into a more integrated environment with increased:
-
-- Compute and storage capacity
-- Concurrent workload support
-- Multi-model availability
-- Network capability
-- Monitoring and automation
-- Reliability and recovery
-- Shared services across projects
-- Operational maturity
-
-### Phase 3 — Mature Dedicated Laboratory
-
-Develop the long-term laboratory environment, potentially including:
-
-- A dedicated facility
-- Higher-density compute
-- Scalable storage and networking
-- Purpose-planned power and cooling
-- Multiple controlled research environments
-- Formal operating and validation procedures
-- Strong audit and evidence-preservation practices
-- Capacity for collaborators or a small research organization
-- Institutional and grant readiness
-
-These phases describe architectural progression, not promised dates. Acquisition, deployment, funding, and facility schedules should be documented only when supported by confirmed decisions and evidence.
-
-## Core Program Areas
-
-As the repository develops, ALIP documentation and implementation records are expected to cover the following areas:
-
-| Area | Responsibility |
-|---|---|
-| Program charter | Mission, authority, objectives, and boundaries |
-| Facility | Physical laboratory and site requirements |
-| Hardware architecture | Compute, storage, networking, power, and expansion design |
-| Phases and milestones | Staged development and measurable checkpoints |
-| Operations | Laboratory procedures, monitoring, maintenance, and recovery |
-| Validation | Acceptance criteria, test results, and reproducibility evidence |
-| Governance | Authorization, change control, logging, and oversight |
-| Cross-project interfaces | How independent projects consume ALIP capabilities |
-| Financial model | Capital costs, operating costs, growth, and sustainability |
-| Funding and grants | Potential funding pathways and proposal development |
-| Risk register | Technical, operational, financial, and facility risks |
-| Intellectual property | Ownership, provenance, and potentially protectable designs |
-| Data and schemas | Structured records produced by the program |
-| Decisions and logs | Preserved architectural and operational history |
-
-## What ALIP Is Not
-
-ALIP is not:
-
-- A single AI workstation or GPU build
-- A shopping list for computer hardware
-- One AI model or model-serving application
-- A general-purpose AI assistant
-- A retrieval-augmented generation system
-- An artifact-analysis platform
-- A diagnostics or governance application
-- A cloud-hosting service
-- A grant proposal
-- The entirety of the blAIne ecosystem
-
-ALIP may contain, operate, validate, or support examples of these systems. Its own identity is the controlled laboratory and infrastructure program beneath them.
-
-## Current Status
-
-ALIP currently has a developed program concept, architectural direction, governance principles, phased-growth model, and defined relationship to downstream AI projects. This repository begins the process of consolidating that work into an authoritative, version-controlled project record.
-
-The mature laboratory described here is the intended destination, not a claim that every facility, system, service, or operational process has already been deployed. Confirmed hardware, implemented services, completed validations, costs, and milestones should be recorded individually as the repository is populated.
-
-## Near-Term Repository Priorities
-
-- Establish the authoritative program charter
-- Inventory existing ALIP documents and decisions
-- Record the current infrastructure baseline
-- Define the Phase 1 reference architecture
-- Separate confirmed implementation from proposed design
-- Document cross-project interfaces and shared services
-- Create validation and acceptance criteria
-- Establish decision-record and change-control formats
-- Build an evidence-backed cost, risk, and expansion model
-- Publish a milestone roadmap based on verified dependencies
-
-## Design Principle
+**Codename: Aletheia Structura**
 
 > Build the laboratory as deliberately as the systems that will run inside it.
 
-ALIP exists to ensure that increased AI capability does not come at the expense of human authority, technical understanding, reproducibility, or control.
+ALIP is an independent program for designing, building, operating and evolving a controlled physical AI research laboratory. It provides the computational, environmental, operational and institutional foundation for multiple independent research initiatives, including but not limited to DAIDP.
+
+**Status (2026-12-09): Pre-Phase-1 — substantial architectural definition recovered; physical deployment and operational validation are not verified.** See [PROJECT_STATUS.md](PROJECT_STATUS.md).
+
+## Mission
+
+> To design, build, and operate a controlled AI infrastructure laboratory that enables deterministic, reproducible, and governance-driven AI systems research while supporting scalable expansion into broader controlled AI initiatives.
+
+ALIP is neither a single AI application nor a hardware shopping list. Its scope encompasses facilities, power, cooling, compute, storage, networking, research execution environments, operational governance, validation, financing, risk and intellectual property. The laboratory is intended both to support AI research and to enable research into the infrastructure and execution conditions underlying AI systems.
+
+## Governing principles
+
+1. Infrastructure growth must be staged and milestone-driven.
+2. Facility capacity must precede compute scaling.
+3. Deterministic and reproducible execution environments are mandatory.
+4. Hardware acquisition must be architecturally justified and phase-aligned.
+5. Phase-3 End-State Architecture is declared before Phase-1 deployment.
+6. Grant positioning must align with infrastructure realism and governance integrity.
+7. IP and disclosure discipline must be maintained prior to public technical exposure.
+8. Expansion must be evidence-driven, not capacity-driven.
+
+Human authority, explicit change control, evidence preservation and controlled failure behavior apply throughout the program. Determinism is a research objective requiring workload-specific validation, not a claim that all AI workloads are inherently bitwise deterministic.
+
+## Architectural role
+
+```mermaid
+flowchart TB
+    A["Independent AI research initiatives"]
+    B["Governed execution and shared research services"]
+    C["ALIP laboratory operations and validation"]
+    D["Compute, storage and segmented networking"]
+    E["Facility, power, cooling and physical security"]
+    A --> B --> C --> D --> E
+```
+
+ALIP remains structurally independent of DAIDP and any other downstream project. Projects retain their own application logic, intellectual property and development authority. Shared infrastructure interfaces and resource allocation policies remain to be specified; the diagram is a target relationship, not a deployed topology.
+
+Potential workloads include local inference, multi-model experimentation, retrieval and embeddings, model evaluation, practical fine-tuning, deterministic replay, infrastructure benchmarking and governed long-running services.
+
+## Phase architecture
+
+| Phase | Purpose | Rack ceiling | Minimum electrical headroom |
+|---|---|---:|---:|
+| Phase-1 | Deterministic infrastructure baseline | 1 | 20% |
+| Phase-2 | Controlled scaling and sustainable multi-initiative operation | 3 active | 25% |
+| Phase-3 | Declared maximum intended architecture | 6 | 30% |
+
+The ceilings are architectural constraints, not installed equipment or procurement commitments. Headroom calculation and electrical design must be formally engineered and validated.
+
+### Phase-1 — Deterministic Infrastructure Baseline
+
+Establish a minimal viable dedicated laboratory with stable power and cooling, limited-node compute, structured storage, backups, network isolation, human authorization and reproducibility evidence. Multi-rack deployment is prohibited. Controlled shutdown following component failure is acceptable.
+
+[Phase-1 baseline](phases/phase_1/PHASE_1_INFRASTRUCTURE_BASELINE.md)
+
+### Phase-2 — Controlled Scaling
+
+Introduce multi-node research, concurrent workloads, tiered redundant storage, network segmentation, stronger governance and mandatory graceful degradation.
+
+**Phase-2 is a valid indefinite operational configuration, not a mandatory stepping stone to Phase-3.** Continued operation requires sustained stability, validated resilience, current governance records, active risk management and incident logging.
+
+[Phase-2 framework](phases/phase_2/PHASE_2_CONTROLLED_SCALING.md)
+
+### Phase-3 — Declared End-State Architecture
+
+Define the maximum intended laboratory envelope before Phase-1 deployment. The target includes multi-rack infrastructure, structured cooling, dedicated management roles, formal storage tiers, segmented networking and documented failure-mode testing.
+
+Expansion beyond Phase-2 is optional and must be justified by validated resource demand, funding alignment, research requirements or institutional needs. Prestige and speculative capacity are not valid triggers.
+
+[Phase-3 declaration](phases/phase_3_end_state/PHASE_3_ARCHITECTURE_DECLARATION.md)
+
+Phase transitions require explicit documentation, validation evidence, governance review and risk register updates. Phase skipping and architectural regression are prohibited; temporary capacity reductions do not change phase classification. Later S1 amendments establish the Phase-2 steady-state posture and rack ceilings; older phase documents remain preserved pending formal reconciliation.
+
+## Graceful degradation
+
+ALIP prioritizes hardware protection, research continuity and controlled reduction of capacity over uncontrolled failure or uptime at any cost.
+
+- Phase-1: graceful degradation optional; safe shutdown acceptable.
+- Phase-2: graceful degradation required, including proportionate cooling and circuit resilience, monitoring, workload prioritization and protection of critical workloads.
+- Phase-3: failure behavior must be documented, tested, logged and validated.
+
+The exact throttling hierarchy, failure thresholds, automation and emergency procedures remain to be engineered. Safety takes precedence over continued operation.
+
+See [S1, sections 8–9](governance/S1_phase_architecture_definition/S1_PHASE_ARCHITECTURE_DEFINITION.md).
+
+## Facility and infrastructure strategy
+
+Facility capacity governs compute growth. Suitable commercial or industrial space must support dedicated electrical distribution, expandable cooling, physical access control, rack-compatible layout, networking and future expansion. Residential environments are excluded from the formal facility baseline.
+
+Historical planning explored a roughly 2,000–2,500 sq ft expansion-capable shell, a smaller filtered environmental pod for initial equipment, and lease versus ownership options. These are planning assumptions, not selected property or engineered construction specifications.
+
+Power and cooling must precede compute additions. Hardware selection is workload-driven, emphasizing memory capacity, sustained stability, support lifecycle and reproducibility compatibility rather than specific product models. Storage evolves from structured drives to formal execution, dataset, artifact and archival tiers. Network architecture evolves toward separated research, management and external-access boundaries.
+
+See the [property evaluation checklist](facility/S2_facility_requirements/PROPERTY_TOUR_CHECKLIST.md).
+
+## Subsystem registry
+
+S0 defines the authoritative program structure. The following table reports recovered document coverage, not formal lifecycle approval or implementation.
+
+| ID | Subsystem | Recovered documentation |
+|---|---|---|
+| S0 | [Project Index & Governance Spine](project_index/S0_MASTER_INDEX.md) | Populated |
+| S1 | [Phase Architecture Definition](governance/S1_phase_architecture_definition/S1_PHASE_ARCHITECTURE_DEFINITION.md) | Populated; later amendments restored |
+| S2 | [Facility Requirements & Site Envelope](facility/S2_facility_requirements/S2_FACILITY_REQUIREMENTS_AND_SITE_ENVELOPE.md) | Populated |
+| S3 | [Power & Cooling Architecture](facility/S3_power_and_cooling_architecture/S3_POWER_AND_COOLING_ARCHITECTURE.md) | Populated |
+| S4 | [Hardware Architecture Trajectory](hardware_architecture/S4_hardware_architecture_trajectory/S4_HARDWARE_ARCHITECTURE_TRAJECTORY.md) | Populated |
+| S5 | [Financial Modeling Discipline](financial_model/S5_financial_modeling_discipline/S5_FINANCIAL_MODELING_DISCIPLINE.md) | Populated |
+| S6 | [Grant Strategy & Alignment Framework](grants/S6_grant_strategy_and_alignment/S6_GRANT_STRATEGY_AND_ALIGNMENT_FRAMEWORK.md) | Populated |
+| S7 | [IP & Disclosure Governance](intellectual_property/S7_ip_and_disclosure_governance/S7_IP_AND_DISCLOSURE_GOVERNANCE.md) | Populated |
+| S8 | [Operations & Lab Governance](operations/S8_operations_and_lab_governance/S8_OPERATIONS_AND_LAB_GOVERNANCE.md) | Empty scaffold |
+| S9 | [Validation & Benchmarking Framework](validation/S9_validation_and_benchmarking_framework/S9_VALIDATION_AND_BENCHMARKING_FRAMEWORK.md) | Empty scaffold |
+| S10 | [Risk Model & Failure Containment](risk_register/S10_risk_model_and_failure_containment/S10_RISK_MODEL_AND_FAILURE_CONTAINMENT_ARCHITECTURE.md) | Empty scaffold |
+| S11 | [External Partnerships & Institutional Interface](governance/S11_external_partnerships_and_institutional_interface/S11_EXTERNAL_PARTNERSHIPS_AND_INSTITUTIONAL_INTERFACE.md) | Empty scaffold |
+
+The original S0 registry still lists S1–S11 as PLANNED. Formal status reconciliation remains outstanding.
+
+## Research evidence and governance
+
+ALIP is intended to preserve sufficient execution context to recreate experiments and investigate differences: hardware, software and model identities, inputs, parameters, environmental conditions, authorization, outputs and validation results. Workload-specific repeatability criteria, operational procedures and evidence schemas remain to be developed.
+
+Historical scaffolds establish dedicated milestone, risk, governance, validation, incident, grant, IP, financial, facility and hardware tracking records. Empty ledgers do not constitute evidence of completed work.
+
+The [Universal Handoff Template](documentation/UNIVERSAL_HANDOFF_TEMPLATE_MASTER_v5.md) preserves historical development and continuity discipline.
+
+## Financial, funding and IP discipline
+
+Capital deployment must be phase-aligned, facility-aligned and financially justified. Grant eligibility and funding strategy should be evaluated before major acquisition; grant alignment does not establish an award or require every purchase to be grant-funded. Financial planning must include operating costs and contingency reserves.
+
+Legal entity formation, ownership, funding eligibility and IP protection remain unverified. Public disclosure and collaboration must respect the S7 review requirements and independent project ownership boundaries.
+
+## Current maturity and next checkpoint
+
+Historical recovery restored 33 files, including 13 substantive documents, 16 empty scaffolds, three historical state/tree records and a recovery provenance report. Eight of twelve subsystem documents are populated and all three phase definitions are present. No physical laboratory deployment, approved bill of materials, selected facility, funded budget or operational acceptance results are established by the repository.
+
+Next work is architectural consolidation, S8–S11 development, measurable validation criteria, facility and financial feasibility, and a Phase-1 reference implementation plan. These are proposed next activities, not lifecycle approvals.
+
+- [Current project status](PROJECT_STATUS.md)
+- [Historical recovery provenance](documentation/HISTORICAL_ARTIFACT_RECOVERY_2026-12-09.md)
+- [Historical conversation archives](extracted_chats/)
+- [Historical checkpoint](CURRENT_STATE.txt) — not current status
 
 ## License
 
-No license has been assigned yet. Until a license is added, all rights are reserved by the project owner.
+No license has been assigned. Until a license is added, all rights are reserved by the project owner.
