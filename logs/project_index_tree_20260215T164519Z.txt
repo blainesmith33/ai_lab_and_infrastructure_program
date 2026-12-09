@@ -1,3 +1,4 @@
+/run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521/ai-lab-infrastructure-program
 ├── charter
 ├── cross_project_interfaces
 │   └── daidp
