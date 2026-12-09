@@ -2,6 +2,8 @@
 
 > A staged program for building a privately controlled, scalable, reproducible, and governed AI research environment.
 
+> **Repository availability (2026-12-08):** The canonical GitHub repository currently contains documentation only; no deployed infrastructure or validation records are tracked here yet.
+
 ## Overview
 
 ALIP is the program responsible for designing, building, operating, and evolving the physical and computational foundation required for serious AI research under direct human control.
